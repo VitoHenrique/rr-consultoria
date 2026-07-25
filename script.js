@@ -121,6 +121,19 @@ const bioData = {
             <p>Se você trabalhou nos últimos 2 anos ou saiu recentemente de uma empresa e sente que algo ficou pendente, eu posso analisar seu caso sem custo inicial.</p>
             <p>Gostaria de tirar alguma dúvida sobre o seu contrato ou rescisão? Basta me responder por aqui.</p>
         `
+    },
+    rafael: {
+        name: "Rafael Soares - Consultor Estratégico",
+        text: `
+            <p>Reconhecido pela sua integridade, comprometimento, responsabilidade e postura profissional, constrói parcerias sólidas baseadas em confiança e transparência, tornando-se um consultor ativo no crescimento e fortalecimento dos negócios que atende.</p>
+            <p>Seu diferencial está na combinação entre visão estratégica, disciplina e execução eficiente, garantindo não apenas planejamento, mas resultados concretos.</p>
+            <p><strong>Pilares de Atuação:</strong></p>
+            <ul>
+                <li>Integridade e Transparência nas Parcerias;</li>
+                <li>Visão Estratégica e Disciplina de Negócios;</li>
+                <li>Execução Eficiente voltada para Resultados Concretos.</li>
+            </ul>
+        `
     }
 };
 

@@ -71,6 +71,7 @@ nav .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    max-width: 1300px;
 }
 
 .mobile-menu-btn {
@@ -84,28 +85,32 @@ nav .container {
 }
 
 .logo {
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     font-weight: 700;
     color: var(--gold);
     text-decoration: none;
     letter-spacing: 2px;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .nav-links {
     display: flex;
-    gap: 2.5rem;
+    gap: 1.1rem;
     list-style: none;
+    align-items: center;
 }
 
 .nav-links a {
     color: var(--text-main);
     text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 300;
+    font-size: 0.75rem;
+    font-weight: 400;
     text-transform: uppercase;
-    letter-spacing: 3px;
+    letter-spacing: 1.2px;
     transition: var(--transition);
-    opacity: 0.8;
+    opacity: 0.85;
+    white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -1769,15 +1774,7 @@ footer {
     }
 }
 
-@media (max-width: 768px) {
-    section {
-        padding: 60px 0;
-    }
-
-    .container {
-        padding: 0 1.5rem;
-    }
-
+@media (max-width: 1150px) {
     .mobile-menu-btn {
         display: block;
     }
@@ -1787,6 +1784,7 @@ footer {
         top: 0;
         right: -100%;
         width: 80%;
+        max-width: 380px;
         height: 100vh;
         background: rgba(10, 10, 10, 0.98);
         backdrop-filter: blur(20px);
@@ -1795,7 +1793,7 @@ footer {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        gap: 2rem;
+        gap: 1.5rem;
         transition: var(--transition);
         z-index: 1000;
         border-left: 1px solid var(--gold-border);
@@ -1803,6 +1801,16 @@ footer {
 
     .nav-links.active {
         right: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 60px 0;
+    }
+
+    .container {
+        padding: 0 1.5rem;
     }
 
     .hero {

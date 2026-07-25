@@ -23,12 +23,12 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#trabalhista">Trabalhista</a></li>
                 <li><a href="#previdenciario">Previdenciário</a></li>
                 <li><a href="#tributario">Tributário</a></li>
                 <li><a href="#resultados">Resultados</a></li>
-                <li><a href="#socios">Sócios</a></li>
-                <li><a href="#consultor">Consultor</a></li>
+                <li><a href="#profissionais">Profissionais</a></li>
+                <li><a href="#unidades">Unidades</a></li>
                 <li><a href="#depoimentos">Depoimentos</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
@@ -61,22 +61,20 @@
                 <h2>Sobre Nós</h2>
             </div>
             <div class="about-content">
-                <p>A R&R Consultoria é especializada em Direito Trabalhista Estratégico, com foco na orientação de
-                    trabalhadores e na gestão de passivos para empresas.</p>
-                <p>Nossa missão é equilibrar as relações de trabalho através de uma análise detalhada e preventiva,
-                    garantindo que os direitos fundamentais sejam respeitados e que empresas operem com segurança
-                    jurídica.</p>
+                <p>A R&R Consultoria é especializada em Direito Trabalhista Estratégico, com foco na orientação de trabalhadores, em busca das melhores soluções para cada caso com a melhor indicação.</p>
+                <p>Também atuamos na orientação e encaminhamento a profissionais especializados nas áreas Previdenciária e Tributária, garantindo um atendimento integrado e de alto padrão.</p>
+                <p>Nosso compromisso é construir relações de confiança, oferecendo soluções eficientes, atendimento humanizado e suporte de excelência em cada etapa da jornada de nossos clientes.</p>
             </div>
         </div>
     </section>
 
     <div class="section-divider"></div>
 
-    <!-- Services Section -->
-    <section class="services reveal" id="servicos">
+    <!-- Services / Trabalhista Section -->
+    <section class="services reveal" id="trabalhista">
         <div class="container">
             <div class="section-header">
-                <h2>Nossos Serviços</h2>
+                <h2>Trabalhista</h2>
             </div>
             <div class="services-grid services-dual">
                 <!-- Seção 1: Para Trabalhadores -->
@@ -276,11 +274,11 @@
 
     <div class="section-divider"></div>
 
-    <!-- Partners Section -->
-    <section class="partners reveal" id="socios">
+    <!-- Profissionais Section -->
+    <section class="partners reveal" id="profissionais">
         <div class="container">
             <div class="section-header">
-                <h2>Sócios</h2>
+                <h2>Profissionais</h2>
             </div>
             <div class="partners-grid">
                 <div class="partner-card" data-partner="romulo">
@@ -294,6 +292,12 @@
                     <h3>Roberta Soares</h3>
                     <p class="partner-subtitle">Sócia Fundadora</p>
                     <button class="btn btn-bio" onclick="toggleBio('roberta')">Quem sou eu</button>
+                </div>
+                <div class="partner-card" data-partner="rafael">
+                    <img src="images/consultor.jpeg" alt="Rafael Soares - Consultor Estratégico" class="partner-image">
+                    <h3>Rafael Soares</h3>
+                    <p class="partner-subtitle">Consultor Estratégico</p>
+                    <button class="btn btn-bio" onclick="toggleBio('rafael')">Quem sou eu</button>
                 </div>
             </div>
         </div>
@@ -310,46 +314,6 @@
             </div>
         </div>
     </div>
-
-    <div class="section-divider"></div>
-
-    <!-- Consultant Section -->
-    <section class="consultant reveal" id="consultor">
-        <div class="container">
-            <div class="consultant-wrapper">
-                <div class="consultant-image-container">
-                    <div class="consultant-image-frame">
-                        <img src="images/consultor.jpeg" alt="Rafael Soares - Consultor R&R" class="consultant-img">
-                        <div class="image-overlay-glow"></div>
-                    </div>
-                </div>
-                <div class="consultant-info">
-                    <div class="consultant-header">
-                        <span class="eyebrow">Consultoria Estratégica</span>
-                        <h2>Rafael Soares</h2>
-                    </div>
-                    <div class="consultant-bio">
-                        <p>Reconhecido pela sua integridade, comprometimento, responsabilidade e postura profissional, constrói parcerias sólidas baseadas em confiança e transparência, tornando-se um consultor ativo no crescimento e fortalecimento dos negócios que atende.</p>
-                        <p>Seu diferencial está na combinação entre visão estratégica, disciplina e execução eficiente, garantindo não apenas planejamento, mas resultados concretos.</p>
-                    </div>
-                    <div class="consultant-values">
-                        <div class="value-item">
-                            <i data-lucide="shield-check"></i>
-                            <span>Integridade</span>
-                        </div>
-                        <div class="value-item">
-                            <i data-lucide="trending-up"></i>
-                            <span>Visão Estratégica</span>
-                        </div>
-                        <div class="value-item">
-                            <i data-lucide="award"></i>
-                            <span>Resultados</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <div class="section-divider"></div>
 
@@ -444,9 +408,9 @@
     <div class="section-divider"></div>
     <!-- Contact Section -->
     <section class="contact reveal" id="contato">
-        <div class="container">
+        <div class="container" id="unidades">
             <div class="section-header">
-                <h2>Contato</h2>
+                <h2>Unidades & Contato</h2>
             </div>
             <div class="contact-grid">
                 <!-- Painel de Informações e Endereços -->
@@ -586,11 +550,11 @@
         <div class="container">
             <span class="footer-logo">R&R CONSULTORIA</span>
             <ul class="footer-links">
+                <li><a href="#trabalhista">Trabalhista</a></li>
                 <li><a href="#previdenciario">Previdenciário</a></li>
                 <li><a href="#tributario">Tributário</a></li>
-                <li><a href="#socios">Sócios</a></li>
-                <li><a href="#consultor">Consultor</a></li>
-                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#profissionais">Profissionais</a></li>
+                <li><a href="#unidades">Unidades</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
             <p class="copyright">&copy; 2026 R&R Consultoria. Todos os direitos reservados.</p>
