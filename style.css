@@ -796,17 +796,6 @@ nav .container {
     transform: scale(1.02);
 }
 
-.partner-placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
-    font-family: 'Playfair Display', serif;
-    font-size: 3.5rem;
-    letter-spacing: 4px;
-    color: var(--gold);
-}
-
 .partner-card h3 {
     font-size: 1.35rem;
     color: var(--gold);
