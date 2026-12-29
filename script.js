@@ -87,7 +87,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 const bioData = {
     roberta: {
-        name: "Roberta Soares - Sócia Fundadora",
+        name: "Roberta Soares - Sócia-Fundadora",
         text: `
             <p>Como Sócia Fundadora da R&R Consultoria, meu trabalho consiste em analisar de forma inicial a situação do trabalhador desligado, ajudando a identificar possíveis irregularidades e esclarecer dúvidas sobre seus direitos.</p>
             <p><strong>Tópicos ou principais pedidos:</strong></p>
@@ -105,7 +105,7 @@ const bioData = {
         `
     },
     romulo: {
-        name: "Romulo Soares - Sócio Fundador",
+        name: "Rômulo Soares - Sócio-Fundador",
         text: `
             <p>Como Sócio Fundador da R&R Consultoria, meu trabalho consiste em analisar de forma inicial a situação do trabalhador desligado, ajudando a identificar possíveis irregularidades e esclarecer dúvidas sobre seus direitos.</p>
             <p><strong>Tópicos ou principais pedidos:</strong></p>
@@ -123,7 +123,7 @@ const bioData = {
         `
     },
     rafael: {
-        name: "Rafael Soares - Consultor Estratégico",
+        name: "Rafael Soares - Consultor",
         text: `
             <p>Reconhecido pela sua integridade, comprometimento, responsabilidade e postura profissional, constrói parcerias sólidas baseadas em confiança e transparência, tornando-se um consultor ativo no crescimento e fortalecimento dos negócios que atende.</p>
             <p>Seu diferencial está na combinação entre visão estratégica, disciplina e execução eficiente, garantindo não apenas planejamento, mas resultados concretos.</p>

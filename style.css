@@ -256,180 +256,85 @@ nav .container {
     background: #0f0f0f;
 }
 
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    align-items: stretch;
+/* Shared by Trabalhista, Previdenciário and Profissionais */
+.area-text {
+    max-width: 850px;
+    margin: 0 auto;
 }
 
-.services-dual {
-    grid-template-columns: 1fr 1fr;
+.area-text p {
+    color: #b8b8b8;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+}
+
+.area-text p:last-child {
+    margin-bottom: 0;
+}
+
+.demands-title {
+    max-width: 850px;
+    margin: 4rem auto 2.5rem;
+    text-align: center;
+    text-wrap: balance;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--gold);
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.demands-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-@media (max-width: 900px) {
-    .services-dual {
-        grid-template-columns: 1fr;
-    }
+.demands-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
 }
 
-.service-card {
-    background: var(--bg-card);
-    padding: 3.5rem 2rem;
-    border-radius: 4px;
-    border: 1px solid var(--glass-border);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    transition: var(--transition);
-    text-align: center;
-    position: relative;
-    height: 100%;
-    display: flex;
+.demands-grid-3 .feature-item {
     flex-direction: column;
-    align-items: center; /* Center header elements */
-    overflow: hidden;
+    gap: 1.25rem;
 }
 
-.service-card::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: var(--gold);
-    transform: scaleX(0);
-    transition: var(--transition);
-}
-
-.service-card:hover::after {
-    transform: scaleX(1);
-}
-
-.service-card:hover {
-    border-color: var(--gold-border);
-    background: rgba(197, 160, 89, 0.03);
-    transform: translateY(-8px);
-    box-shadow: 0 40px 80px rgba(0,0,0,0.6);
-}
-
-.service-icon {
-    font-size: 2rem;
-    color: var(--gold);
-    margin-bottom: 1rem;
-    display: flex;
-    justify-content: center;
-}
-
-.service-card h3 {
-    font-size: 1.25rem;
-    margin-bottom: 1rem;
-    color: var(--gold);
-}
-
-.service-card .service-desc {
-    color: var(--text-muted);
-    font-size: 0.85rem;
-    margin-bottom: 1.5rem;
-    line-height: 1.5;
-    font-style: italic;
+.area-closing {
+    max-width: 850px;
+    margin: 3.5rem auto 0;
+    padding: 2rem 2.5rem;
     text-align: center;
+    background: rgba(197, 160, 89, 0.04);
+    border: 1px solid var(--gold-border);
+    border-radius: 12px;
 }
 
-.service-card ul {
-    list-style: none;
-    text-align: left;
-    width: 100%;
-    margin-top: 1rem;
-}
-
-/* Multi-column for long lists */
-.service-card ul.multi-col {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem 2rem;
-}
-
-@media (max-width: 1100px) {
-    .service-card ul.multi-col {
-        grid-template-columns: 1fr;
-    }
-}
-
-.service-card li {
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    margin-bottom: 0.8rem;
-    padding-left: 1.5rem;
-    position: relative;
-    line-height: 1.4;
-    font-weight: 300;
-}
-
-.service-card li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.6rem;
-    width: 6px;
-    height: 1px;
-    background: var(--gold);
-}
-
-.service-card li:hover {
-    color: var(--text-main);
-}
-
-/* New Service Content Styles */
-.service-content {
-    text-align: left;
-    width: 100%;
-}
-
-.service-content p {
-    margin-bottom: 1.5rem;
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    font-weight: 300;
-}
-
-.highlight-text {
-    color: var(--text-main) !important;
-    font-weight: 500 !important;
-    border-left: 2px solid var(--gold);
-    padding-left: 1.5rem;
-}
-
-.partners-services-box {
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid var(--glass-border);
-    padding: 1.5rem;
-    border-radius: 8px;
-    margin-top: 2rem;
-}
-
-.box-title {
-    display: block;
-    font-size: 0.85rem;
+.area-closing h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
     color: var(--gold);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 1rem;
-    font-weight: 600;
+    margin-bottom: 0.75rem;
 }
 
-.partners-services-box ul {
-    margin-top: 0;
+.area-closing p {
+    color: #b8b8b8;
+    font-weight: 300;
 }
 
-.partners-services-box li {
-    font-size: 0.85rem;
+.area-closing p + p {
+    margin-top: 0.75rem;
 }
 
-.h-full {
-    height: 100%;
+.area-closing strong {
+    color: var(--text-main);
+    font-weight: 500;
 }
 
 /* --- Previdenciario Section --- */
@@ -455,33 +360,18 @@ nav .container {
     font-size: 3rem;
     font-weight: 400;
     color: var(--gold);
-    margin-top: 0.5rem;
-    margin-bottom: 1rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
-.gold-text {
-    color: var(--gold) !important;
-}
-
-.section-tagline {
-    font-size: 1.15rem;
-    color: var(--text-muted);
-    margin-bottom: 3rem;
-    font-weight: 300;
-    line-height: 1.6;
-}
-
-.section-tagline strong {
+.previdenciario-content h2 span {
+    display: block;
+    margin-top: 0.75rem;
+    font-size: 1.5rem;
+    line-height: 1.4;
     color: var(--text-main);
-    font-weight: 500;
-}
-
-.previdenciario-features {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
 }
 
 .feature-item {
@@ -857,18 +747,23 @@ nav .container {
     background: var(--bg-dark);
 }
 
+.partners .area-text {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
 .partners-grid {
-    display: flex;
-    justify-content: center;
-    gap: 4rem;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
 }
 
 .partner-card {
-    width: 350px;
+    display: flex;
+    flex-direction: column;
     text-align: center;
     background: var(--bg-card);
-    padding: 2rem;
+    padding: 1.25rem;
     border-radius: 12px;
     border: 1px solid var(--glass-border);
     backdrop-filter: blur(10px);
@@ -884,8 +779,9 @@ nav .container {
 
 .partner-image {
     width: 100%;
-    height: 400px;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: top;
     border-radius: 4px;
     margin-bottom: 1.5rem;
     transition: var(--transition);
@@ -900,8 +796,19 @@ nav .container {
     transform: scale(1.02);
 }
 
+.partner-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
 .partner-card h3 {
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     color: var(--gold);
     margin-bottom: 0.25rem;
 }
@@ -912,11 +819,12 @@ nav .container {
     margin-bottom: 0.5rem;
 }
 
-.partner-specialty {
-    color: var(--text-main);
-    font-size: 0.95rem;
+.partner-role {
+    color: #b8b8b8;
+    font-size: 0.9rem;
     font-weight: 300;
-    margin-bottom: 2rem;
+    line-height: 1.6;
+    margin: 0.75rem 0 1.5rem;
 }
 
 .btn-bio {
@@ -1553,8 +1461,9 @@ footer {
 
 .footer-links {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 2rem;
+    gap: 1rem 2rem;
     margin-bottom: 1.5rem;
     list-style: none;
 }
@@ -1721,7 +1630,7 @@ footer {
         text-align: center;
     }
 
-    .previdenciario-features {
+    .previdenciario .area-text {
         text-align: left;
     }
 
@@ -1768,7 +1677,9 @@ footer {
         padding: 0 2rem;
     }
 
-    .tributario-grid {
+    .tributario-grid,
+    .demands-grid-3,
+    .partners-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
     }
@@ -1881,8 +1792,18 @@ footer {
         display: none;
     }
 
-    .partner-card {
-        width: 100%;
+    .demands-grid,
+    .partners-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .demands-title {
+        font-size: 1.25rem;
+        margin: 3rem auto 2rem;
+    }
+
+    .area-closing {
+        padding: 1.75rem 1.5rem;
     }
 
     .contact-grid {
